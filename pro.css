@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+.header {
+    width: 100%;
+    height: 100vh;
+    background-color: lightblue;
+}
+nav {
+    display: flex;
+    margin: auto;
+    width: 90%;
+    padding: 20px;
+    align-items: center;
+    justify-content: space-between;
+}
+li {
+    display: inline-block;
+    list-style: none;
+    margin: 10px;
+}
+a {
+    text-decoration: none;
+    color: black;
+    font-weight: bolder;
+    padding: 5px;
+}
+a:hover {
+    background-color: seagreen;
+    border-radius: 2px;
+    color: white;
+}
+.button-cv, .button-gfc {
+    display: inline-block;
+    margin-left: 0%;
+    border-radius: 5px;
+    transition: background-color 0.5s;
+    background: black;
+    padding: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.button-cv:hover {
+    background-color: white;
+    color: black;
+}
+.button-gfc {
+    background: lightsalmon;
+}
+.button-gfc:hover {
+    background-color: white;
+    color: black;
+}
+.body {
+    margin-left: 100px;
+    margin-top: 100px;
+}
+h1 {
+    font-size: 50px;
+    color: black;
+    margin-bottom: 20px;
+}
+.demo1 {
+    color: orange;
+    font-size: 20px;
+    margin-bottom: 40px;
+}
+.demo2 {
+    line-height: 20px;
+    font-size: 23px;
+}
+.button-lrn, .button-hire {
+    background: lightsalmon;
+    padding: 10px 12px;
+    text-decoration: none;
+    font-weight: bold;
+    color: whitesmoke;
+    display: inline-block;
+    margin: 30px 8px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    border: none;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+.button-lrn:hover {
+    background-color: whitesmoke;
+    color: black;
+}
+.button-hire {
+    background: black;
+}
+.button-hire:hover {
+    background-color: seagreen;
+}
+.green {
+    color: seagreen;
+}
+.image {
+    max-width: fit-content;
+    height: 47%;
+    width: 54%;
+   
+    position: absolute;
+    bottom: 35%;
+    right: 25%;
+}
+
+  
+ 
+
+.icon {
+    height: 120%;
+    position: absolute;
+    left: 50%;
+    transform: translate(-60%);
+    clip-path: circle(50%);
+}
